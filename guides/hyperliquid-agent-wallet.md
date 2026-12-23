@@ -16,7 +16,7 @@ Full interactive guide: https://hypecopy.trade/guide
 
 ## Step 3: Create Your First Copy Strategy
 1. Open the **Copy Console** (`https://hypecopy.trade/copy`) and click **+ New Copy Strategy**.
-2. Choose **Hyperliquid**, **Binance**, **OKX**, or **Gate.io**, then search by trader name or wallet address.
+2. Choose **Hyperliquid**, **Binance**, or **OKX**, then search by trader name or wallet address.
 3. Pick **Paper Funds** (free practice) or **Live Funds → Hyperliquid**.
 4. Choose **Fixed Margin** or **Proportional Ratio**, leverage mode (**Follow Leverage** or **Fixed Leverage**), and optional TP/SL thresholds.
 5. Start the strategy and monitor fills & PnL in real time.

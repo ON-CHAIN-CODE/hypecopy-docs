@@ -4,7 +4,7 @@ HypeCopy is designed around **non-custodial execution** and **least-privilege AP
 
 ## 1. Your Funds Never Leave Your Account
 - **Hyperliquid**: Trades execute through the official Hyperliquid **Agent API Wallet** protocol. An Agent Wallet can only sign perpetual order actions and **cannot withdraw, transfer, or bridge funds**.
-- **CEX (Binance / OKX / Gate.io)**: You only need to grant **Read + Futures Trading** permissions. **Never enable Withdrawal permissions** on any API key.
+- **CEX (Binance / OKX)**: You only need to grant **Read + Futures Trading** permissions. **Never enable Withdrawal permissions** on any API key.
 
 ## 2. Encrypted Credential Storage
 - Agent private keys and CEX API secrets are encrypted at rest using **AES-256-GCM**.
